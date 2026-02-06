@@ -7,7 +7,7 @@ import reportWebVitals from './reportWebVitals';
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <App />
+    <App /> {/* The App component is the main component of the application. It is responsible for rendering the entire application. */}
   </React.StrictMode>
 );
 
